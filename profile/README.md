@@ -1,4 +1,4 @@
-# TIIX
+# GENESIS
 
 Plataforma modular desenvolvida em **PHP + WordPress**, com foco em gestão, automação, integrações e escalabilidade.
 
